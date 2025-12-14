@@ -1,0 +1,151 @@
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #ffffff;
+  color: #111827;
+}
+
+body.dark {
+  background: #121212;
+  color: #e5e7eb;
+}
+
+/* CONTENEDOR */
+.table-wrapper {
+  overflow: auto;
+  max-height: calc(100vh - 40px);
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+body.dark .table-wrapper {
+  box-shadow: 0 1px 4px rgba(0,0,0,0.4);
+}
+
+/* TABLA */
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  font-size: 13px;
+}
+
+/* HEADER */
+thead th {
+  position: sticky;
+  top: 0;
+  background: #f9fafb;
+  color: #374151;
+  font-weight: 600;
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 2px solid #e5e7eb;
+  z-index: 1;
+}
+
+body.dark thead th {
+  background: #1f2933;
+  color: #e5e7eb;
+  border-bottom-color: #374151;
+}
+
+/* CELDAS */
+tbody td {
+  padding: 6px 10px;
+  border-bottom: 1px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+body.dark tbody td {
+  border-bottom-color: #2a2a2a;
+}
+
+/* FILAS */
+tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+body.dark tbody tr:nth-child(even) {
+  background: #181818;
+}
+
+tbody tr:hover {
+  background: #eef2ff;
+}
+
+body.dark tbody tr:hover {
+  background: #1e293b;
+}
+
+/* TÍTULOS DESTACADOS */
+th {
+  text-transform: capitalize;
+  letter-spacing: 0.02em;
+}
+
+/* SCROLLBAR (opcional pero lindo) */
+.table-wrapper::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb {
+  background: #c7d2fe;
+  border-radius: 8px;
+}
+
+body.dark .table-wrapper::-webkit-scrollbar-thumb {
+  background: #334155;
+}
+
+
+/* CABECERAS EXCEL */
+.col-header,
+.row-header,
+.corner {
+  background: #f3f4f6;
+  color: #374151;
+  font-weight: 600;
+  text-align: center;
+  user-select: none;
+}
+
+body.dark .col-header,
+body.dark .row-header,
+body.dark .corner {
+  background: #1f2933;
+  color: #e5e7eb;
+}
+
+/* ESQUINA */
+.corner {
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 3;
+}
+
+/* LETRAS */
+.col-header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+body.dark .col-header {
+  border-bottom-color: #374151;
+}
+
+/* NÚMEROS */
+.row-header {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  border-right: 2px solid #e5e7eb;
+}
+
+body.dark .row-header {
+  border-right-color: #374151;
+}
